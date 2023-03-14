@@ -3,9 +3,6 @@
 2. [My topic subtitle](#Heading-2)
 
 
-
-
-
 # Heading 1
 
 Here is my text.
@@ -18,6 +15,13 @@ Here is my text.
 
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=RGOj5yH7evk">
+         <img src="https://img.youtube.com/vi/RGOj5yH7evk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 
 ## Heading 2
 
