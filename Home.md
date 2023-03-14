@@ -14,7 +14,7 @@ Here is my text.
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
-![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
+![image](https://github.com/Nampoothiri/Tech-docs/blob/main/github%20sample%20image.png)
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=RGOj5yH7evk">
