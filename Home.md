@@ -9,10 +9,12 @@ Here is my text.
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
-
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
 ## Heading 2
 
 ### Heading 3
 
 Welcome to the Tech-docs wiki!
+
+[vandananamphu@gmail.com](mailto:vandananamphu@gmail.com)
